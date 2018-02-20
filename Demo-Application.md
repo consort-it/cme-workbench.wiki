@@ -1,5 +1,20 @@
 [[CME Workbench]]
 
+# Timesheet use case
+
+The timesheet app features a demo use case from IT. Several consultants work on different projects and use the app to report the activity to their managers.
+
+![Screen1]()
+
+# Showcased elements & practices
+
+The timesheet app illustrates elements which are required by most of the typical business applications:
+- Authentication (login with AWS Cognito)
+- Authorization (different roles via JWT scopes)
+- NoSQL data base (using managed AWS PostgresSQL)
+- Mobile first design (using Material Design user interface components)
+
+# Technical compontents
 The demo application is composed of several components to create a **timesheet app** (an angular app with some backend services and authentication):
 
 Component | Description | Docker-Container
