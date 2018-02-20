@@ -1,2 +1,2 @@
 [[Home]] <br />
-[https://github.com/consort-it/Confluence-Adapter/blob/master/README.md Confluence Adapter]
+[https://github.com/consort-it/Confluence-Adapter Confluence Adapter]
