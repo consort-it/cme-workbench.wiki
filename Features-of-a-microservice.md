@@ -1,5 +1,7 @@
 Our base setup is deployed to Kubernetes. This means any Docker container/microservice has to be Kubernetes compliant. While this compliance might sound "product specific" it just means that the microservices are build according to the [12 factor app rules](https://dzone.com/articles/the-12-factor-app-a-java-developers-perspective):
 
+[overview](https://github.com/consort-it/cme-workbench/blob/master/img/github-microservice.PNG)
+
 # Endpoints
 The service usually exposes endpoints on different ports:
 - 80: REST API for clients
@@ -7,6 +9,13 @@ The service usually exposes endpoints on different ports:
 
 # Authorization
 Any 'non public' method in a REST API has to be secured by JWTs which are expected in the Authorization http-header.
+
+**Because AWS Cognito generates the JWT token the microservices are AWS specific.**
+
+# Service to Service communication
+Asynchronous communication requires some message broker (which is in many cases RabbitMQ). Our CME services use AWS SQS.
+
+**Because AWS SQS delivers messages the microservices are AWS specific**
 
 # Environment variables
 Configuration is taken from env variables.
