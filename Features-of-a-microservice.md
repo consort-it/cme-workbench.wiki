@@ -10,7 +10,7 @@ The service usually exposes endpoints on different ports:
 # Authorization
 Any 'non public' method in a REST API has to be secured by JWTs which are expected in the Authorization http-header.
 
-For details see [[Identities & Security contexts]].
+For details see [[Identities &amp; Security contexts]].
 
 **Because AWS Cognito generates the JWT token the microservices are AWS specific.**
 
