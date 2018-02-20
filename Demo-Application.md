@@ -1,5 +1,3 @@
-[[CME Workbench]]
-
 # Timesheet use case
 
 The **timesheet app** features a demo use case from IT. Several consultants work on different projects and use the app to report the activity to their managers.
