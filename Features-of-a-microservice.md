@@ -4,8 +4,8 @@ Our base setup is deployed to Kubernetes. This means any Docker container/micros
 
 # Endpoints
 The service usually exposes endpoints on different ports:
-- 80: REST API for clients
-- 81: Tooling/Actuator ports like /health used by Kubernetes cluster management
+- 8080: REST API for clients
+- 8081: Tooling/Actuator ports like /health used by Kubernetes cluster management
 
 # Authorization
 Any 'non public' method in a REST API has to be secured by JWTs which are expected in the Authorization http-header.
