@@ -4,7 +4,9 @@
 
 The timesheet app features a demo use case from IT. Several consultants work on different projects and use the app to report the activity to their managers.
 
-![Screen1]()
+![Screen1](https://github.com/consort-it/cme-workbench/blob/master/img/tracking-1.PNG)
+
+![Screen2](https://github.com/consort-it/cme-workbench/blob/master/img/tracking-2.PNG)
 
 # Showcased elements & practices
 
@@ -13,6 +15,8 @@ The timesheet app illustrates elements which are required by most of the typical
 - Authorization (different roles via JWT scopes)
 - NoSQL data base (using managed AWS PostgresSQL)
 - Mobile first design (using Material Design user interface components)
+- Composing a "dumb" UI with REST microservices
+- Using cloud services (like S3, SQS, SNS) in microservices
 
 # Technical compontents
 The demo application is composed of several components to create a **timesheet app** (an angular app with some backend services and authentication):
