@@ -1,4 +1,0 @@
-= [[CME Workbench]] =
-== [[Microservices]] ==
-== [[Demo Application]] ==
-== [[CI / CD]] ==
