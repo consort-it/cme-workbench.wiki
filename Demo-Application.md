@@ -2,11 +2,17 @@
 
 # Timesheet use case
 
-The timesheet app features a demo use case from IT. Several consultants work on different projects and use the app to report the activity to their managers.
+The **timesheet app** features a demo use case from IT. Several consultants work on different projects and use the app to report the activity to their managers.
+
+This is a sample list of activities for the consultant Nico König for a day:
 
 ![Screen1](https://github.com/consort-it/cme-workbench/blob/master/img/tracking-1.PNG)
 
+This is the dialog to add or edit an acivity:
+
 ![Screen2](https://github.com/consort-it/cme-workbench/blob/master/img/tracking-2.PNG)
+
+The demo app doesn't feature complex business logic - it is all about the plumbing.
 
 # Showcased elements & practices
 
