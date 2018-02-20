@@ -1,1 +1,2 @@
-[[CME Workbench]]
+[[CME Workbench]] <br />
+[https://github.com/consort-it/Confluence-Adapter Confluence Adapter]
