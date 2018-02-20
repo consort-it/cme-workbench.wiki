@@ -1,3 +1,5 @@
+Our base setup is deployed to Kubernetes. This means any Docker container/microservice has to be Kubernetes compliant. While this compliance might sound "product specific" it just means that the microservices are build according to the [12 factor app rules](https://dzone.com/articles/the-12-factor-app-a-java-developers-perspective):
+
 # Endpoints
 The service usually exposes endpoints on different ports:
 - 80: REST API for clients
