@@ -1,0 +1,12 @@
+When you first start the Angular client it queries some information which is then put in the local storage of the browser:
+
+- User pool settings (for AWS cognito)
+- Local environment (protocol and host)
+- Dev environment (protocol and host)
+- Prod environment (protocol and host)
+
+The workbench then queries the "tooling"-namespace for running workbench services.
+
+
+
+
