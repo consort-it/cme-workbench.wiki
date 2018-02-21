@@ -1,3 +1,5 @@
+## Client side startup actions
+
 When you first start the Angular client it queries some information which is then put in the local storage of the browser:
 
 - User pool settings (for AWS cognito)
