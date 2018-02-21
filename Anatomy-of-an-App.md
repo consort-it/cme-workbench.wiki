@@ -4,3 +4,5 @@ The timesheet demo app illustrates the minimal set of components for a typical m
 * Backend microservice (for data persistence)
 * Worker service (for async data import/export)
 * Synthetic test (containerized integration test)
+
+![Demo app](https://github.com/consort-it/cme-workbench/blob/master/img/github-demo-app.PNG)
