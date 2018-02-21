@@ -9,6 +9,8 @@ The workbench then queries the "tooling"-namespace of each Kubernetes environmen
 
 ![sequence](https://github.com/consort-it/cme-workbench/blob/master/img/github-startup-sequence.PNG)
 
+This sequence is necessary because the microservices for CME Workbench use a security-in-depth approach and can't be accessed without valid JWT token.
+
 
 
 
