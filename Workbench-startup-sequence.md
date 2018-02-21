@@ -7,6 +7,8 @@ When you first start the Angular client it queries some information which is the
 
 The workbench then queries the "tooling"-namespace for running workbench services.
 
+![sequence](https://github.com/consort-it/cme-workbench/blob/master/img/github-startup-sequence.PNG)
+
 
 
 
