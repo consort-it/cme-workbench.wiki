@@ -11,11 +11,11 @@ The workbench then queries the "tooling"-namespace of each Kubernetes environmen
 
 This sequence is necessary because the microservices for CME Workbench use a security-in-depth approach and can't be accessed without valid JWT token.
 
-# Credentials for Kubernetes
+## Credentials for Kubernetes
 
 You might have noticed that the UI only requires the URLs for the Kubernetes environment. The credentials for those environments are configured with the microservices and can't been modified/viewed in the workbench! 
 
-# Credentials for the Microservice kubernetes-adapter
+## Credentials for the Microservice kubernetes-adapter
 
 None of the tooling microservices ("adapters") can be accessed without autentication/authorization. These credentials are transported via a JWT issued by AWS Cognito. The microservice checks for each REST request from a client if the current user is authorized to perform the action.
 
