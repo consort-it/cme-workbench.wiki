@@ -1,4 +1,4 @@
-The timesheet demo app illustrates the minimal set of components for a typical **microservice app**:
+The timesheet demo app features the minimal set of components for a typical **microservice app**:
 
 * Angular REST Client (static HTML in S3)
 * Backend microservice (for data persistence)
