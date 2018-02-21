@@ -5,7 +5,7 @@ When you first start the Angular client it queries some information which is the
 - Dev environment (protocol and host)
 - Prod environment (protocol and host)
 
-The workbench then queries the "tooling"-namespace for running workbench services.
+The workbench then queries the "tooling"-namespace of each Kubernetes environment for running workbench services.
 
 ![sequence](https://github.com/consort-it/cme-workbench/blob/master/img/github-startup-sequence.PNG)
 
