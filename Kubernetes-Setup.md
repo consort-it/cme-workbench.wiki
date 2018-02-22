@@ -5,6 +5,27 @@ Because we need some hooks for the CD pipeline we need a well defined setup whic
 
 ![setup](https://github.com/consort-it/cme-workbench/blob/master/img/github-k8s-config.PNG)
 
+## Usage of host headers
+
+Our setup implies that two namespaces in kubernetes form enviornments: dev and prod. Those environments need different host names in Route 53 which are mapped to the same ELB.
+
+Do not forget to add those hosts (=routing information) to the ingress resources later on:
+```
+apiVersion: extensions/v1beta1
+kind: Ingress
+metadata:
+  name: sample-ingress-nginx
+  annotations:
+    kubernetes.io/ingress.class: "nginx"
+spec:
+  rules:
+  - host: devhost.com
+    http:
+      paths:
+      - path: /tasks
+```
+The host header configuration is the reaseon why we can expose different paths for dev and prod system.
+
 ## Installing nginx as ingress controller
 
 Per default there is no ingress controller installed with most Kubernetes setups. For ingress resources (=partial configurations of the nginx reverse proxy section) to work at all it is necessary to install a nginx ingress controller.
