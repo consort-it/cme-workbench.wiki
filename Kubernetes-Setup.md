@@ -30,7 +30,7 @@ spec:
       paths:
       - path: /tasks
 ```
-The host header configuration is the reaseon why we can expose different paths for dev and prod system.
+The host header configuration is the reason why we can expose different paths for dev and prod system.
 
 ## Installing nginx as ingress controller
 
