@@ -5,6 +5,10 @@ Because we need some hooks for the CD pipeline we need a well defined setup whic
 
 ![setup](https://github.com/consort-it/cme-workbench/blob/master/img/github-k8s-config.PNG)
 
+## Dev and prod environments
+
+To have some kind of half-way realistic setup we will use two namespaces in Kubernetes to simulate a development environment (dev) and production environment (prod).
+
 ## Usage of host headers
 
 Our setup implies that two namespaces in kubernetes form enviornments: dev and prod. Those environments need different host names in Route 53 which are mapped to the same ELB.
