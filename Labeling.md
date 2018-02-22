@@ -1,4 +1,4 @@
-Putting labels on resources is one of the core principles for any cloud or container orchestration. It is the technical enabler to filter raw data for reports.
+Attaching **labels on resources** is one of the core principles for any cloud or container orchestration. It is the technical enabler to filter raw data for reports.
 
 Labels are key/value pairs which can be applied to:
 - Docker images
