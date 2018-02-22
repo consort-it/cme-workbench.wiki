@@ -41,8 +41,8 @@ See also the explanations at [Installing nginx ingress controller](http://rahmon
 ## Configuring ELB as k8s service
 Kubernetes needs to know about the external AWS load balancer. This is done by defining a service and annotating the SSL termination ("backend communication via https"):
 ```
-kind: Service  
 apiVersion: v1  
+kind: Service  
 metadata:  
   name: aws-elb-service
   namespace: nginx
@@ -64,3 +64,8 @@ spec:
       targetPort: 80
   type: LoadBalancer
 ```
+
+## Exposing nginx as endpoint to the ELB
+
+One of the crucial points in the call chain is how the ingress controller can be contacted by the ELB: After the protocol was switched from https: to http on the load balancer the host is replaced and the original request host is added as http header by the ELB (along with some other forwarding information).
+
