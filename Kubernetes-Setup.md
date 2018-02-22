@@ -9,7 +9,7 @@ Because we need some hooks for the CD pipeline we need a well defined setup whic
 
 To have some kind of half-way realistic setup we will use two namespaces in Kubernetes to simulate a development environment (dev) and production environment (prod).
 
-Please note that this is just **demo setup** for the CME Workbench - in the real world you can build the same setup in many ways, like completely separate Kubernetes cluster for dev and prod.
+Please note that this is just **demo setup** for the CME Workbench - in the real world you can build the same setup in many ways, like completely separate Kubernetes clusters for dev and prod.
 
 ## Usage of host headers
 
