@@ -4,3 +4,29 @@ Because we need some hooks for the CD pipeline we need a well defined setup whic
 - Host headers / namespaces
 
 ![setup](https://github.com/consort-it/cme-workbench/blob/master/img/github-k8s-config.PNG)
+
+## Configuring ELB as k8s service
+`
+kind: Service  
+apiVersion: v1  
+metadata:  
+  name: aws-elb-service
+  namespace: nginx
+  annotations:
+    service.beta.kubernetes.io/aws-load-balancer-ssl-ports: "443"
+    service.beta.kubernetes.io/aws-load-balancer-ssl-cert: "arn:aws:acm:us-west-2:accountNumber:certificate/certificateName"
+    service.beta.kubernetes.io/aws-load-balancer-backend-protocol: "http"
+spec:  
+  selector:
+    deployment: aws-elb-service
+  ports:
+    - name: http
+      protocol: TCP
+      port: 80
+      targetPort: 80
+    - name: https
+      protocol: TCP
+      port: 443
+      targetPort: 80
+  type: LoadBalancer
+`
