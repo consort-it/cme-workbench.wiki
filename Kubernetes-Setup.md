@@ -23,6 +23,7 @@ metadata:
   name: sample-ingress-nginx
   annotations:
     kubernetes.io/ingress.class: "nginx"
+    ingress.kubernetes.io/rewrite-target: /
 spec:
   rules:
   - host: devhost.com
