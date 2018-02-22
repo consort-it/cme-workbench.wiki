@@ -1,1 +1,1 @@
-![setup](https://github.com/consort-it/cme-workbench/tree/master/img/gihub-k8s-setup.PNG)
+![setup](https://github.com/consort-it/cme-workbench/blob/master/img/github-k8s-config.PNG)
