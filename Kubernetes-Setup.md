@@ -70,3 +70,5 @@ spec:
 
 One of the crucial points in the call chain is how the ingress controller can be contacted by the ELB: After the protocol was switched from https: to http on the load balancer the host is replaced and the original request host is added as http header by the ELB (along with some other forwarding information).
 
+Nginx is a [simple fanout](https://kubernetes.io/docs/concepts/services-networking/ingress/#simple-fanout) for all services in the cluster.
+
