@@ -14,6 +14,6 @@ This tutorial is split into 2 parts:
 * Type in a pool name and click on "Review defaults"
 * Review the settings and click on "Create pool"
 * Now click on "Users and groups"
-* Yo can add a user
+* You can add a user
 
 ## 2. How to connect your app to Cognito
