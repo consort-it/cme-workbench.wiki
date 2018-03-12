@@ -17,6 +17,6 @@ This tutorial is split into 2 parts:
 * You can add a user
 
 ## 2. How to connect your app to Cognito
-Install the npm or yarn package aws-amplify
-Add ui elements for your user login to your app
-Connect your login ui to AWS Cognito following the instructions instructions on the aws-amplify github page
+* Install the npm or yarn package aws-amplify
+* Add ui elements for your user login to your app
+* Connect your login ui to AWS Cognito following the instructions instructions on the aws-amplify github page
